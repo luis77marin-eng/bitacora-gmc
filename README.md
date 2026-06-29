@@ -1,0 +1,2 @@
+# bitacora-gmc
+Bitácora GMC
